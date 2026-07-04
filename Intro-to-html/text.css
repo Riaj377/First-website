@@ -1,0 +1,38 @@
+p{
+    font-family:verdana;
+    margin-bottom: 0px;
+    margin-top: 0px;  
+}
+
+
+.html{
+    font-family:verdana;
+    font-weight: bold;
+    margin-bottom: 0px;
+    font-size: 18;
+}
+
+.in{
+
+    margin-bottom: 15px;
+    width:300px;
+}
+
+.b{
+    color:gray;
+    width:128px;
+    margin-bottom: 20px;
+}
+.get-button{
+
+    background-color: green;
+    color:white;
+    cursor: pointer;
+    border-radius:3px;
+    border:none;
+    transition:0.15s;
+}
+.get-button:hover{
+
+    background-color: red;
+}

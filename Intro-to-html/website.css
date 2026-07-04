@@ -1,0 +1,53 @@
+.addtocart-button{
+
+    background-color:yellow;
+    color:black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    height:40px;
+    width:110px;
+}
+
+.addtocart-button:hover{
+
+    opacity:0.3;
+}
+.buynow-button{
+
+    background-color: orange;
+    color:black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    height:40px;
+    width:110px;
+}
+
+
+.buynow-button:hover{
+
+     opacity:0.8;
+}
+
+
+
+.nike{
+
+    font-weight: bold;
+}
+
+.in{
+
+    color:orange;
+}
+
+.Backtoamazon-link{
+
+    color:rgb(80, 80, 126);
+}
+
+.Backtoamazon-link:hover{
+
+    color:orange;
+}
